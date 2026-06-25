@@ -1,0 +1,22 @@
+{"timestamp": "2026-06-25 12:08:11.448", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:11.550", "nivel": "ERRO", "servico": "compra", "mensagem": "Operação falhou", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:13.736", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:13.836", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:13.838", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "USD/BRL", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:13.939", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "USD/BRL", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:43.199", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:43.299", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:43.302", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "sell"}}
+{"timestamp": "2026-06-25 12:08:43.403", "nivel": "ERRO", "servico": "compra", "mensagem": "Operação falhou", "dados": {"ativo": "ETH/USDT", "acao": "sell"}}
+{"timestamp": "2026-06-25 12:08:55.637", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:08:55.738", "nivel": "ERRO", "servico": "compra", "mensagem": "Operação falhou", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:33:58.220", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:33:58.321", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:33:58.325", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "USD/BRL", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:33:58.426", "nivel": "ERRO", "servico": "compra", "mensagem": "Operação falhou", "dados": {"ativo": "USD/BRL", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:33:58.429", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "sell"}}
+{"timestamp": "2026-06-25 12:33:58.530", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "ETH/USDT", "acao": "sell"}}
+{"timestamp": "2026-06-25 12:34:02.724", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:34:02.825", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "ETH/USDT", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:34:02.827", "nivel": "INFO", "servico": "compra", "mensagem": "Requisição recebida", "dados": {"ativo": "USD/BRL", "acao": "comprar"}}
+{"timestamp": "2026-06-25 12:34:02.928", "nivel": "INFO", "servico": "compra", "mensagem": "Operação realizada com sucesso", "dados": {"ativo": "USD/BRL", "acao": "comprar"}}

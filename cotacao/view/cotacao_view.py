@@ -1,11 +1,15 @@
+from shared.logger import Logger
 class CotacaoView:
+    def __init__(self):
+        self.logger = Logger("cotacao")
+        
     def exibir_cotacao(self, cotacoes: list[dict]):
-        print("\n[Cotação] Cotações geradas:")
+        self.logger.info("Cotações geradas", {"cotacoes": cotacoes})
         for cotacao in cotacoes:
-            print(f"  {cotacao['ativo']} - Preço: {cotacao['preco']} (TTL: {cotacao['ttl_ms']}ms)")
+            self.logger.info("Cotação gerada", {"ativo": cotacao['ativo'], "preco": cotacao['preco'], "ttl_ms": cotacao['ttl_ms']})
 
     def exibir_erro(self):
-        print("\n[Cotação] Erro ao obter cotação. Tente novamente mais tarde.")
+        self.logger.erro("Erro ao obter cotação. Tente novamente mais tarde.")
 
     def exibir_request(self, ativos: list):
-        print(f"\n[Cotação] Requisição recebida: {ativos}")
+        self.logger.info("Requisição recebida", {"ativos": ativos})

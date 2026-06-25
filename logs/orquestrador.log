@@ -1,0 +1,174 @@
+{"timestamp": "2026-06-25 12:08:05.208", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "2ea0ce92"}}
+{"timestamp": "2026-06-25 12:08:05.208", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:05.209", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:05.212", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "2ea0ce92", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:07.214", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "becdd87b"}}
+{"timestamp": "2026-06-25 12:08:07.214", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:07.215", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:07.231", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "becdd87b", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:09.233", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "c63ae6ce"}}
+{"timestamp": "2026-06-25 12:08:09.234", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:09.236", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:09.257", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "c63ae6ce", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:11.258", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "37a47fc5"}}
+{"timestamp": "2026-06-25 12:08:11.258", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:11.258", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:11.281", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:11.281", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1274.43 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:11.282", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.82 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:11.282", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:11.447", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:08:11.447", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:08:11.550", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "37a47fc5", "motivo": "Falha na compra de ETH/USDT"}}
+{"timestamp": "2026-06-25 12:08:13.552", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "8c14457e"}}
+{"timestamp": "2026-06-25 12:08:13.554", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:13.555", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:13.560", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:13.560", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1315.22 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:13.561", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.88 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:13.561", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:13.734", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:08:13.735", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:08:13.837", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compra realizada — ETH/USDT por $1315.22"}
+{"timestamp": "2026-06-25 12:08:13.837", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando USD/BRL..."}
+{"timestamp": "2026-06-25 12:08:13.940", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compra realizada — USD/BRL por $4.88"}
+{"timestamp": "2026-06-25 12:08:13.940", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ordem concluída com sucesso", "dados": {"ordem_id": "8c14457e"}}
+{"timestamp": "2026-06-25 12:08:15.942", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "818edf46"}}
+{"timestamp": "2026-06-25 12:08:15.943", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:15.945", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:15.950", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:15.950", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1285.02 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:15.950", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $5.25 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:15.951", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:16.103", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:08:16.103", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:08:21.180", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "818edf46", "motivo": "Compra falhou: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente"}}
+{"timestamp": "2026-06-25 12:08:23.182", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "b422c9d6"}}
+{"timestamp": "2026-06-25 12:08:23.182", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:23.182", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:23.184", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "b422c9d6", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:25.185", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "9c9246bd"}}
+{"timestamp": "2026-06-25 12:08:25.186", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:25.186", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:25.197", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "9c9246bd", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:27.198", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "c41f791e"}}
+{"timestamp": "2026-06-25 12:08:27.199", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:27.200", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:27.206", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:27.207", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1239.02 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:27.207", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $5.11 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:27.207", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:27.360", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:08:27.360", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:08:34.447", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "c41f791e", "motivo": "Compra falhou: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente"}}
+{"timestamp": "2026-06-25 12:08:36.450", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "6ab5a631"}}
+{"timestamp": "2026-06-25 12:08:36.451", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:36.452", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:36.471", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "6ab5a631", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:38.472", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "1340994a"}}
+{"timestamp": "2026-06-25 12:08:38.473", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:38.473", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:38.492", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "1340994a", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:40.493", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "c5820773"}}
+{"timestamp": "2026-06-25 12:08:40.493", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:40.494", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:40.496", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:40.497", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1334.23 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:40.497", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.93 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:40.497", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:40.666", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:08:40.667", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:08:43.300", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compra realizada — ETH/USDT por $1334.23"}
+{"timestamp": "2026-06-25 12:08:43.300", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "[Orquestrador] TTL expirado — abortando operação"}
+{"timestamp": "2026-06-25 12:08:43.301", "nivel": "AVISO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compensando — vendendo ETH/USDT"}
+{"timestamp": "2026-06-25 12:08:43.403", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "c5820773", "motivo": "Falha na compra do ativo 2"}}
+{"timestamp": "2026-06-25 12:08:45.405", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "b98a9371"}}
+{"timestamp": "2026-06-25 12:08:45.406", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:45.407", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:45.410", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "b98a9371", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:47.411", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "0a8c4ef9"}}
+{"timestamp": "2026-06-25 12:08:47.413", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:47.414", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:47.419", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "0a8c4ef9", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:49.420", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "229853df"}}
+{"timestamp": "2026-06-25 12:08:49.422", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:49.423", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:49.426", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "229853df", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:51.427", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "ecf8959c"}}
+{"timestamp": "2026-06-25 12:08:51.428", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:51.429", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:51.445", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "ecf8959c", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:53.446", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "e7569f64"}}
+{"timestamp": "2026-06-25 12:08:53.448", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:53.449", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:53.455", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "e7569f64", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:55.457", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "292a34ca"}}
+{"timestamp": "2026-06-25 12:08:55.458", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:55.459", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:55.464", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:55.464", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1287.26 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:55.465", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.76 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:55.465", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:55.617", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:08:55.618", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:08:55.738", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "292a34ca", "motivo": "Falha na compra de ETH/USDT"}}
+{"timestamp": "2026-06-25 12:08:57.740", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "7c7a427c"}}
+{"timestamp": "2026-06-25 12:08:57.741", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:57.743", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:57.749", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "7c7a427c", "motivo": "Cotação retornou erro"}}
+{"timestamp": "2026-06-25 12:08:59.751", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "36db86e9"}}
+{"timestamp": "2026-06-25 12:08:59.752", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:08:59.754", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Obtendo cotação..."}
+{"timestamp": "2026-06-25 12:08:59.759", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:08:59.759", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1329.17 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:59.760", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.81 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:08:59.761", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:08:59.913", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "36db86e9", "motivo": "Risco negou operação"}}
+{"timestamp": "2026-06-25 12:33:56.023", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "a0afe914"}}
+{"timestamp": "2026-06-25 12:33:56.024", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:33:56.024", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Scatter/Gather — buscando cotações em paralelo..."}
+{"timestamp": "2026-06-25 12:33:56.030", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Gather — agregando respostas..."}
+{"timestamp": "2026-06-25 12:33:56.030", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "a0afe914", "motivo": "Cotação de ETH/USDT retornou erro"}}
+{"timestamp": "2026-06-25 12:33:58.031", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "f0d15064"}}
+{"timestamp": "2026-06-25 12:33:58.032", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:33:58.033", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Scatter/Gather — buscando cotações em paralelo..."}
+{"timestamp": "2026-06-25 12:33:58.051", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Gather — agregando respostas..."}
+{"timestamp": "2026-06-25 12:33:58.052", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:33:58.052", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1283.87 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:33:58.052", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.82 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:33:58.052", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:33:58.205", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:33:58.206", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:33:58.322", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compra realizada — ETH/USDT por $1283.87"}
+{"timestamp": "2026-06-25 12:33:58.323", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando USD/BRL..."}
+{"timestamp": "2026-06-25 12:33:58.427", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "f0d15064", "motivo": "Falha na compra de USD/BRL"}}
+{"timestamp": "2026-06-25 12:33:58.428", "nivel": "AVISO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compensando — vendendo ETH/USDT"}
+{"timestamp": "2026-06-25 12:33:58.532", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "f0d15064", "motivo": "Falha na compra do ativo 2"}}
+{"timestamp": "2026-06-25 12:34:00.533", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "4e96cc97"}}
+{"timestamp": "2026-06-25 12:34:00.534", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:34:00.534", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Scatter/Gather — buscando cotações em paralelo..."}
+{"timestamp": "2026-06-25 12:34:00.550", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Gather — agregando respostas..."}
+{"timestamp": "2026-06-25 12:34:00.550", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "4e96cc97", "motivo": "Cotação de USD/BRL retornou erro"}}
+{"timestamp": "2026-06-25 12:34:02.552", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "22ac2118"}}
+{"timestamp": "2026-06-25 12:34:02.552", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:34:02.553", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Scatter/Gather — buscando cotações em paralelo..."}
+{"timestamp": "2026-06-25 12:34:02.566", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Gather — agregando respostas..."}
+{"timestamp": "2026-06-25 12:34:02.566", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:34:02.567", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1293.1 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:34:02.567", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $5.1 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:34:02.567", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:34:02.721", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Risco aprovado — "}
+{"timestamp": "2026-06-25 12:34:02.722", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando ETH/USDT..."}
+{"timestamp": "2026-06-25 12:34:02.826", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compra realizada — ETH/USDT por $1293.1"}
+{"timestamp": "2026-06-25 12:34:02.826", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Comprando USD/BRL..."}
+{"timestamp": "2026-06-25 12:34:02.930", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Compra realizada — USD/BRL por $5.1"}
+{"timestamp": "2026-06-25 12:34:02.931", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ordem concluída com sucesso", "dados": {"ordem_id": "22ac2118"}}
+{"timestamp": "2026-06-25 12:34:04.933", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Iniciando ordem", "dados": {"ordem_id": "23e3a9a7"}}
+{"timestamp": "2026-06-25 12:34:04.934", "nivel": "INFO", "servico": "orquestrador", "mensagem": "Ativos", "dados": {"ativos": ["ETH/USDT", "USD/BRL"]}}
+{"timestamp": "2026-06-25 12:34:04.934", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Scatter/Gather — buscando cotações em paralelo..."}
+{"timestamp": "2026-06-25 12:34:04.958", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Gather — agregando respostas..."}
+{"timestamp": "2026-06-25 12:34:04.958", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Cotações recebidas:"}
+{"timestamp": "2026-06-25 12:34:04.959", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  ETH/USDT: $1284.4 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:34:04.959", "nivel": "INFO", "servico": "orquestrador", "mensagem": "  USD/BRL: $4.92 (TTL: 300ms)"}
+{"timestamp": "2026-06-25 12:34:04.959", "nivel": "INFO", "servico": "orquestrador", "mensagem": "[Orquestrador] Estado: Verificando risco..."}
+{"timestamp": "2026-06-25 12:34:05.124", "nivel": "ERRO", "servico": "orquestrador", "mensagem": "Ordem abortada", "dados": {"ordem_id": "23e3a9a7", "motivo": "Risco negou operação"}}

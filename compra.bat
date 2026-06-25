@@ -1,0 +1,1 @@
+python compra/main.py

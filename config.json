@@ -1,0 +1,36 @@
+{
+    "ordens": 5,
+    "ativos": ["ETH/USDT", "USD/BRL"],
+    "cotacao1": {
+        "host": "localhost",
+        "port": 5001,
+        "ativo": "ETH/USDT",
+        "sucesso_rate": 0.9,
+        "latencia_ms": 100,
+        "ttl_ms": 300
+    },
+    "cotacao2": {
+        "host": "localhost",
+        "port": 5004,
+        "ativo": "USD/BRL",
+        "sucesso_rate": 0.9,
+        "latencia_ms": 100,
+        "ttl_ms": 300
+    },
+    "risco": {
+        "host": "localhost",
+        "port": 5002,
+        "sucesso_rate": 0.8,
+        "latencia_ms": 150
+    },
+    "compra": {
+        "host": "localhost",
+        "port": 5003,
+        "sucesso_rate": 0.5,
+        "latencia_ms": 100
+    },
+    "retry": {
+        "maximo_tentativas": 3,
+        "intervalo": 0.5
+    }
+}

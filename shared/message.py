@@ -9,6 +9,9 @@ class Message:
     def to_json(self):
         return json.dumps({"action": self.action, "payload": self.payload, "status": self.status, "error": self.error})
 
+    def is_ok(self) -> bool:
+        return self.status == "success"
+
     @staticmethod
     def from_json(json_str):
         objeto_mensagem = json.loads(json_str)

@@ -1,9 +1,13 @@
+from shared.logger import Logger
 class RiscoView:
+    def __init__(self):
+        self.logger = Logger("risco")
+        
     def exibir_request(self, cotacoes: list):
-        print(f"\n[Risco] Análise solicitada para {len(cotacoes)} ativo(s)")
+        self.logger.info("Análise solicitada", {"cotacoes": cotacoes})
 
     def exibir_aprovado(self, motivo: str):
-        print(f"[Risco] Operação APROVADA — {motivo}")
+        self.logger.info("Operação APROVADA", {"motivo": motivo})
 
     def exibir_negado(self, motivo: str):
-        print(f"[Risco] Operação NEGADA — {motivo}")
+        self.logger.erro("Operação NEGADA", {"motivo": motivo})

@@ -21,13 +21,13 @@ class Servidor(ABC):
         while self._running:
             try:
                 conn, addr = self._server_socket.accept()
-                t = threading.Thread(target=self._processar_connection, args=(conn, addr))
+                t = threading.Thread(target=self.processar_con, args=(conn, addr))
                 t.daemon = True
                 t.start()
             except OSError:
                 break
 
-    def _processar_connection(self, conn: socket.socket, addr):
+    def processar_con(self, conn: socket.socket, addr):
         try:
             data = conn.recv(4096)
             if not data:
@@ -49,7 +49,6 @@ class Servidor(ABC):
 
     @abstractmethod
     def processar(self, message: Message) -> Message:
-        # cada serviço implementa sua própria lógica aqui
         pass
 
     def stop(self):

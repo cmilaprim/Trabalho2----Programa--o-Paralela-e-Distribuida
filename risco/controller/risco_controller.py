@@ -6,10 +6,12 @@ class RiscoController:
         self.sucesso_rate = sucesso_rate
         self.latencia_ms = latencia_ms
     
-    def analisar_risco(self, cotacoes:list) -> AnaliseRisco:
-        time.sleep(self.latencia_ms / 1000)         
+    def analisar_risco(self, cotacoes: list) -> AnaliseRisco:
+        time.sleep(self.latencia_ms / 1000)
         
-        if random.random() < self.sucesso_rate:
-            return AnaliseRisco(aprovado=False, motivo="Risco elevado")
-
-        return AnaliseRisco(aprovado=True, motivo="Risco aceitável")
+        if random.random() > self.sucesso_rate:
+            analise_risco = AnaliseRisco(aprovado=False, motivo="Risco elevado")
+            return analise_risco
+        
+        analise_risco = AnaliseRisco(aprovado=True, motivo="Risco aceitável")
+        return analise_risco

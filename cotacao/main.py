@@ -1,17 +1,22 @@
 import sys
-import os
-sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+import json
+from pathlib import Path
+import argparse
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from cotacao.server import CotacaoServer
 from cotacao.controller.cotacao_controller import CotacaoController
 
-HOST = "localhost"
-PORT = 5001
-sucesso_rate = 0.9  
-latencia_ms = 100       
-TTL_MS = 300   
-
+CONFIG_PATH = Path(__file__).parent.parent / 'config.json'
 if __name__ == "__main__":
-    controller = CotacaoController(sucesso_rate=sucesso_rate, latencia_ms=latencia_ms, ttl_ms=TTL_MS)
-    server = CotacaoServer(HOST, PORT, controller)
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--cotacao', type=str, required=True, help='cotacao1 ou cotacao2')
+    args = parser.parse_args()
+
+    with open(CONFIG_PATH, 'r') as f:
+        config = json.load(f)[args.cotacao]
+
+    controller = CotacaoController(sucesso_rate=config["sucesso_rate"], latencia_ms=config["latencia_ms"], ttl_ms=config["ttl_ms"])
+    server = CotacaoServer(config["host"], config["port"], controller)
     server.start()
